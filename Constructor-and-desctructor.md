@@ -6,7 +6,7 @@
 ### Description
 Constructs and intializes a String object with **content** string and length. 
 ### Return Value
-Returns a pointer to a String structure. Returns NULL if error.
+Returns a pointer to a String object. Returns NULL if error.
 
 ## s_destroy
 ### Synopsis

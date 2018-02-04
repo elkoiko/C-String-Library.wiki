@@ -1,4 +1,4 @@
-#Constructor and desctructor
+# Constructor and desctructor
 
 ## s_construct
 ### Synopsis

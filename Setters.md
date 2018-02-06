@@ -1,34 +1,34 @@
 # Setters
 
 ## s_set
-### SYNOPSIS
+### Synopsis
 ``
 void s_set(String *str, void *newContent, S_TYPE type)
 ``
-### DESCRIPTION
+### Description
 The s_set() function edits the content of the **str** String pointer from **newContent**. **newContent** can either be a char pointer or a String pointer, depending on the value of **type**.
 s_set() does nothing if newContent is NULL.
 
 ## s_upper
-### SYNOPSIS
+### Synopsis
 ``
 void s_upper(String *str)
 ``
-### DESCRIPTION
+### Description
 Upper case the content of **str**.
 
 ## s_lower
-### SYNOPSIS
+### Synopsis
 ``
 void s_lower(String *str)
 ``
-### DESCRIPTION
+### Description
 Lower case the content of **str**.
 
 ## s_reverse
-### SYNOPSIS
+### Synopsis
 ``
 void s_reverse(String *str)
 ``
-### DESCRIPTION
+### Description
 Reverses the content of **str**.

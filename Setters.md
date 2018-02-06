@@ -39,4 +39,4 @@ Reverses the content of **str**.
 void s_replace(String *str, char current, char new)
 ``
 ### Description
-Reveplaces the **current** character by **new** in **str** content.
+Replaces the **current** character by **new** in **str** content.

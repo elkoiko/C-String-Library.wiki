@@ -1,6 +1,4 @@
-#Comparators
-
-# Getters
+# Comparators
 
 ## s_beginsWith
 ### Synopsis

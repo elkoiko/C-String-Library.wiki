@@ -33,7 +33,7 @@ void s_reverse(String *str)
 ### Description
 Reverses the content of **str**.
 
-## s_reverse
+## s_replace
 ### Synopsis
 ``
 void s_replace(String *str, char current, char new)

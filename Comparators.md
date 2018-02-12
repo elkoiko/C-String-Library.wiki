@@ -14,9 +14,9 @@ Returns a boolean if **str** content begins with **str2** content.
 ### Description
 Returns a boolean if **str** content ends with **str2** content.
 
-## s_beginsWith
+## s_contains
 ### Synopsis
-`unsigned char *s_beginsWith(String *str, void *str2, S_TYPE type)`
+`char *s_contains(String *str, void *str2, S_TYPE type)`
 
 ### Description
 Finds the first occurrence of the string **str2** in **str** content.
